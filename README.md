@@ -40,7 +40,7 @@ Acesse no navegador: **http://127.0.0.1:8000**
 
 ## Checklist de Entregas da Avaliação
 
-* [ ] Criar repositório a partir deste template e montar quadro Kanban no **GitHub Projects**.
+* [ ] Criar repositório a partir deste template e montar quadro Kanban.
 * [ ] Preencher a seção **Documentação da Evolução** abaixo (Requisitos, Regra de Negócio e DER).
 * [ ] Criar Model, Migration e Controller para `Descarte` com relacionamento `1:N` (`PontoColeta` -> `Descarte`).
 * [ ] Implementar cadastro de descartes com validação (`peso_kg > 0`), bloqueio para pontos inativos e soma total arrecadada na listagem.
